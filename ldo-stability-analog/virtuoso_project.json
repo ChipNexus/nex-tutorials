@@ -1,0 +1,23 @@
+{
+  "cds_lib": "/path/to/ldo-stability-analog/cds.lib",
+  "cdsinit": null,
+  "setup_script": "/path/to/ldo-stability-analog/source.me",
+  "modules": {},
+  "executables": {
+    "spectre": "/path/to/cadence/SPECTRE/bin/spectre"
+  },
+  "work_lib": "ldo_lib",
+  "layer_map": null,
+  "spectre_models": [
+    {
+      "path": "/path/to/gpdk180/models/gpdk.scs",
+      "section": "NN"
+    }
+  ],
+  "drc_deck": null,
+  "lvs_deck": null,
+  "default_timeout_s": 240,
+  "allow_unsafe_skill": false,
+  "created_at": "2026-12-02T14:03:16+00:00",
+  "updated_at": "2026-12-02T14:03:16+00:00"
+}

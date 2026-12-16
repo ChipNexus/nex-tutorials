@@ -1,0 +1,2 @@
+INCLUDE /path/to/gpdk180/cds.lib
+DEFINE ldo_lib /path/to/ldo-stability-analog/ldo_lib

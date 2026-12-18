@@ -1,2 +1,0 @@
-CDSLIBRARY
-NAMESPACE LibraryUnix
